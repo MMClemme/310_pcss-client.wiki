@@ -4,4 +4,6 @@ This repository will not only contain the client section of the hand-in, but it 
 So do not regard this as only the client, but as the entire hand-in collected.
 
 
-![](https://lh4.ggpht.com/wKrDLLmmxjfRG2-E-k5L5BUuHWpCOe4lWRF7oVs1Gzdn5e5yvr8fj-ORTlBF43U47yI=w300)
+At first we didn't use github, and instead used a whiteboard to track issues by taking pictures every time we added something new to the whiteboard, and then uploaded it to our facebook group.
+ 
+These are the images of the whiteboard issues:
