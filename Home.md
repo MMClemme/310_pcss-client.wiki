@@ -4,4 +4,4 @@ This repository will not only contain the client section of the hand-in, but it 
 So do not regard this as only the client, but as the entire hand-in collected.
 
 
-![](https://gyazo.com/5202d7c2cfa6c4a9f7d48ac295863008)
+![](https://lh4.ggpht.com/wKrDLLmmxjfRG2-E-k5L5BUuHWpCOe4lWRF7oVs1Gzdn5e5yvr8fj-ORTlBF43U47yI=w300)
