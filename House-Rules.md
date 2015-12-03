@@ -5,4 +5,4 @@ We have some rules that need to be followed to create the game as much as a real
 3. The development card, Build Roads, in the original game it gives the player the option of placing two roads. However, in our game it will provide the player with the resources for them to be able to place two roads. The player is not allowed to place anything else other than two roads with the resources provided.
 4. The desert tile piece will in our game give a random effect, instead of the traditional robber.
 5. The development piles are created for each player, which means each player can draw the maximum of each card, (the feature for sharing development pile would be too time consuming to implement). 
-6. The traditional way of starting the game, i.e. from player 1 to player 4 and back again, is not implemented instead player 1 begins and after player 4's turn, the next player is player 1.
+6. The traditional way of starting the game, i.e. from player 1 to player 4 and backwards, is not implemented instead player 1 begins and after player 4's turn, the next player is player 1.
