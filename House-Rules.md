@@ -9,3 +9,4 @@ FYI: There needs to be at minimum four players, to play the game.
 4. The desert tile piece will in our game give a random effect, instead of the traditional robber.
 5. The development piles are created for each player, which means each player can draw the maximum of each card, (the feature for sharing development pile would be too time consuming to implement). 
 6. The traditional way of starting the game, i.e. from player 1 to player 4 and backwards, is not implemented instead player 1 begins and after player 4's turn, the next player is player 1.
+7. The trade option does not trade with other players but with a bank. The bank still requires 4 of the same resource to trade for 1 other resource.
